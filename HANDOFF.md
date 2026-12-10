@@ -5,7 +5,7 @@ incomplete, `docs/dev-log/` is authoritative. Start with
 `docs/dev-log/README.md`, then the most recent entry.
 
 Last updated: 2026-12-10, after the public launch and the Arc sign-in report.
-Based on: main@d37f027
+Based on: main@552b6d0
 
 ## Paste this to start the next session
 
@@ -13,9 +13,8 @@ Based on: main@d37f027
 Continue work on SparePage. First read HANDOFF.md at the repo root, then
 docs/dev-log/2026-12-10-01.md. Don't re-derive context, it's written down.
 
-Decide first: sign-in fails outside Google Chrome (Arc shows Error 400).
-Should we only say "Google Chrome only" for now, or also add a
-launchWebAuthFlow fallback in a new release?
+Nothing is blocking. The website now says sign-in works only in Google Chrome.
+A launchWebAuthFlow fallback for other browsers is undecided and can wait.
 
 Standing rules for this work: no Claude attribution in commits or pull
 requests. Cata is "he".
@@ -23,10 +22,10 @@ requests. Cata is "he".
 Push policy: the wrap-up never pushes, so nothing here has been published.
 Don't push anything unless I ask in that session.
 
-Before anything else, run `git status` and `git log --oneline d37f027..HEAD`.
+Before anything else, run `git status` and `git log --oneline 552b6d0..HEAD`.
 If the repo has moved in ways HANDOFF.md doesn't mention, tell me first.
 
-Then: handle the sign-in decision, and continue the Word add-in.
+Then: continue the Word add-in (confirm Find, Apply and Undo in real Word).
 ```
 
 ## Status in one paragraph
@@ -39,7 +38,7 @@ Chrome.
 ## Immediate next step
 
 1. Push the waiting commits.
-2. Say "Google Chrome only" on the site and store (or build the fallback).
+2. Add "Google Chrome only" to the store description (the website already says it).
 3. Word add-in: confirm Find, Apply and Undo in real Word, then set up submission.
 
 ## Read before proposing new work
