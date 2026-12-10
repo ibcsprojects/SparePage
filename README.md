@@ -38,6 +38,8 @@ unfixed before the print dialog opens.
 [Add SparePage from the Chrome Web Store](https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan), open any Google Doc, click the
 SparePage tab on the right edge of the page, then **Connect to Google Docs**.
 
+Sign-in works only in Google Chrome, not in other browsers such as Arc, Brave or Edge.
+
 To run your own copy:
 
 ```bash
