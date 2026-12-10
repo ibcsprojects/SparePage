@@ -114,10 +114,10 @@ function explainLoadError(raw: string): string {
     return `Google sign-in isn't set up for this copy of SparePage. Its extension ID is ${chrome.runtime.id}: register that ID on the Chrome extension OAuth client in Google Cloud, then click Connect again.`
   }
   if (/not granted|revoked/i.test(raw)) {
-    return "Google didn't give SparePage access, or access was removed. Click Connect and approve it. If Google says the app isn't verified, your account must be added as a test user until Google finishes its review."
+    return "Google didn't give SparePage access, or access was removed. Click Connect and approve it."
   }
   if (/did not approve|denied|cancel|access_denied/i.test(raw)) {
-    return 'Sign-in didn\'t finish. If Google said this app is still being tested, your account must be added as a test user. Then click Connect again.'
+    return 'Sign-in didn\'t finish. Click Connect again. A school or work account may need its administrator to allow SparePage.'
   }
   if (/documents\.get 403/.test(raw)) {
     return 'Google refused access to this document (403). Check that the Google Docs API is enabled for the project and that you can open this document.'

@@ -36,7 +36,7 @@
           <a href="pdf-check/">PDF check</a>
           <a href="guide.html">Guide</a>
         </nav>
-        <a class="btn btn-primary btn-sm" href="install.html">Install for Chrome</a>
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
       </div>
     </header>
 
@@ -45,40 +45,22 @@
         <h1>Install SparePage</h1>
         <p class="meta">For Google Docs in Chrome on a computer.</p>
 
-        <div class="callout">
-          <b>Where things stand.</b> SparePage is not in the Chrome Web Store yet, and Google is
-          still reviewing its sign-in. Until that finishes, only approved testers can connect it
-          to Google Docs. To be added,
-          <a href="https://github.com/ibcsprojects/GreenPages/issues">open an issue</a> with the
-          email address of the Google account you use for Docs.
-        </div>
+        <p>
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
+        </p>
 
         <h2>Install it</h2>
         <ol>
-          <li>Install <a href="https://nodejs.org">Node.js</a> if you do not have it.</li>
-          <li>
-            Download the code from
-            <a href="https://github.com/ibcsprojects/GreenPages">GitHub</a> (Code, then Download
-            ZIP) and unzip it.
-          </li>
-          <li>
-            In that folder, run <code>npm install</code> and then <code>npm run build</code>. This
-            creates a folder called <code>dist</code>.
-          </li>
-          <li>
-            In Chrome, open <code>chrome://extensions</code> and turn on <b>Developer mode</b>.
-          </li>
-          <li>Click <b>Load unpacked</b> and choose the <code>dist</code> folder.</li>
+          <li>Open <a href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">SparePage in the Chrome Web Store</a>.</li>
+          <li>Click <b>Add to Chrome</b>, then <b>Add extension</b>.</li>
+          <li>Reload any Google Docs tab you already had open.</li>
         </ol>
 
         <h2>Connect it to Google Docs</h2>
         <ol>
           <li>Open any Google Doc. A small green SparePage tab appears on the right edge of the page.</li>
           <li>Click the tab, then <b>Connect to Google Docs</b>.</li>
-          <li>
-            Google may say it has not verified the app. If your account is on the tester list,
-            choose <b>Continue</b>, then allow access to your Docs.
-          </li>
+          <li>Choose your Google account and allow access to your Docs. Google asks once.</li>
           <li>The list of issues appears. Click <b>Find</b> on one to jump to it.</li>
         </ol>
         <p>
@@ -96,22 +78,21 @@
             <tr>
               <td>&ldquo;Google sign-in isn't set up for this copy of SparePage&rdquo;</td>
               <td>
-                Your copy has a different extension ID from the one Google expects. The message
-                shows your ID; send it in an issue.
+                You are running a copy built by hand. Remove it and install from the Chrome Web
+                Store.
               </td>
             </tr>
             <tr>
               <td>&ldquo;Sign-in didn't finish&rdquo;</td>
               <td>
-                Your account is probably not on the tester list yet, or the Google window was
-                closed. Ask to be added, then click Connect again.
+                The Google window was closed or access was declined. Click Connect again. A school
+                or work account may need its administrator to allow SparePage.
               </td>
             </tr>
             <tr>
               <td>&ldquo;Google refused access to this document (403)&rdquo;</td>
               <td>
-                Check that you can open the document and that you are using the account that was
-                approved.
+                Check that you can open the document with the Google account you connected.
               </td>
             </tr>
             <tr>
@@ -123,6 +104,12 @@
             </tr>
           </tbody>
         </table>
+
+        <h2>Build it yourself</h2>
+        <p>
+          SparePage is open source. To run your own copy, follow the
+          <a href="https://github.com/ibcsprojects/SparePage#readme">instructions on GitHub</a>.
+        </p>
 
         <h2>Remove it</h2>
         <p>
@@ -155,9 +142,9 @@
           </nav>
           <nav class="foot-col" aria-label="Project">
             <h2>Project</h2>
-            <a href="https://github.com/ibcsprojects/GreenPages">Source on GitHub</a>
-            <a href="https://github.com/ibcsprojects/GreenPages/issues">Report an issue</a>
-            <a href="https://github.com/ibcsprojects/GreenPages/security/policy">Security policy</a>
+            <a href="https://github.com/ibcsprojects/SparePage">Source on GitHub</a>
+            <a href="https://github.com/ibcsprojects/SparePage/issues">Report an issue</a>
+            <a href="https://github.com/ibcsprojects/SparePage/security/policy">Security policy</a>
             <a href="mailto:support@sparepage.app">Email support</a>
           </nav>
           <nav class="foot-col" aria-label="Legal">

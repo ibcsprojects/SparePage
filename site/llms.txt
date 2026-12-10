@@ -1,0 +1,33 @@
+# SparePage
+
+> SparePage is a free, open-source tool that finds and fixes formatting that wastes paper and ink when a document is printed: highlighted text, oversized fonts, wide margins, blank pages, large images and wordy paragraphs. It runs in the browser, has no server and uses no AI.
+
+Created by Manav Purswani and Cata Gamero. Not affiliated with Google or Microsoft.
+
+## Tools
+
+- [Chrome extension for Google Docs](https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan): checks the open document and applies the fixes you accept
+- [Install and connect](https://sparepage.app/install.html): setup steps and common sign-in problems
+- [Word file tool](https://sparepage.app/docx-fix/): choose a .docx file and download a corrected copy
+- [PDF check](https://sparepage.app/pdf-check/): finds blank and ink-heavy pages (experimental)
+
+A Word add-in is in testing and is not yet available to install.
+
+## Guides
+
+- [Do it by hand](https://sparepage.app/guide.html)
+- [How to see the page count of a Google Doc before you print](https://sparepage.app/guides/check-page-count-google-docs.html)
+- [How to delete a blank page in Google Docs](https://sparepage.app/guides/delete-blank-page-google-docs.html)
+- [How to delete a blank page in Word](https://sparepage.app/guides/delete-blank-page-word.html)
+- [How to print on both sides in Google Docs](https://sparepage.app/guides/print-double-sided-google-docs.html)
+- [How to print more than one page per sheet](https://sparepage.app/guides/print-multiple-pages-per-sheet.html)
+- [How to reduce the page count of a Google Doc](https://sparepage.app/guides/reduce-page-count-google-docs.html)
+- [How to remove highlighting in Google Docs](https://sparepage.app/guides/remove-highlight-google-docs.html)
+- [How to save ink when printing documents](https://sparepage.app/guides/save-ink-printing-documents.html)
+- [How to shorten wordy writing without losing the point](https://sparepage.app/guides/shorten-wordy-paragraphs.html)
+
+## About
+
+- [Privacy policy](https://sparepage.app/privacy.html)
+- [Terms of use](https://sparepage.app/terms.html)
+- [Source code](https://github.com/ibcsprojects/SparePage)

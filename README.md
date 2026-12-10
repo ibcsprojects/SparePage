@@ -35,7 +35,10 @@ unfixed before the print dialog opens.
 
 ## Install
 
-SparePage isn't in the Chrome Web Store yet. To try it now:
+[Add SparePage from the Chrome Web Store](https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan), open any Google Doc, click the
+SparePage tab on the right edge of the page, then **Connect to Google Docs**.
+
+To run your own copy:
 
 ```bash
 npm install
@@ -44,12 +47,10 @@ npm run build
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and choose the `dist/` folder.
-3. Open any Google Doc. The SparePage button appears in the bottom-right corner of the
-   editor. Click it, then **Connect to Google Docs** (Google asks once).
-4. Click the toolbar icon anywhere else to open a demo document with no sign-in.
+3. Click the toolbar icon on a page that is not a Google Doc to open a demo with no sign-in.
 
-While the Google app is unverified, only accounts added as test users in the Google Cloud
-project can connect. See [docs/SETUP.md](docs/SETUP.md).
+Signing in from your own build may need your own Google Cloud project. See
+[docs/SETUP.md](docs/SETUP.md).
 
 ## Privacy
 
