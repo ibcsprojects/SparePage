@@ -3,6 +3,7 @@
 
 import { DocxError, DocxSession } from './docxFix'
 import { renderFlagCards } from './flagCards'
+import { takeFile } from './handoff'
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T
 
@@ -136,3 +137,4 @@ drop.addEventListener('drop', (e) => {
   e.preventDefault()
   void handleFile((e as DragEvent).dataTransfer?.files?.[0])
 })
+takeFile().then(handleFile, () => {})

@@ -26,382 +26,164 @@
     <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
     <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
   </head>
-  <body>
-    <header class="site-header">
-      <div class="wrap">
-        <a class="brand" href="./"><img src="assets/logo.svg" alt="" /><span class="brand-text"><b>SparePage</b><small>Print fewer pages</small></span></a>
-        <nav aria-label="Site">
-          <a href="install.html">Google Docs</a>
-          <a href="docx-fix/">Word file</a>
-          <a href="pdf-check/">PDF check</a>
-          <a href="guide.html">Guide</a>
+  <body class="bg-cream font-sans text-black antialiased">
+    <!-- Above the card. From 1200px wide, every element sits at its position in the 1366px
+         design (--x, --y: page coordinates of its box); narrower screens stack normally. -->
+    <div class="stage relative desk:h-[1082px]">
+      <p class="flex min-h-[60.5px] items-center justify-center py-2 sm:py-0 gap-4 bg-forest px-4 text-[13px] font-semibold leading-tight text-cream sm:gap-10 sm:text-base desk:absolute desk:inset-x-0 desk:top-0 desk:block desk:p-0">
+        <span class="dp" data-m="b1" style="--x: 468.8px; --y: 22.6px">SparePage is now available on Chrome</span>
+        <a class="dp whitespace-nowrap hover:text-gold" data-m="b2" style="--x: 807px; --y: 22.6px" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Try for free<svg class="ml-[9.5px] inline-block align-[1px] desk:absolute desk:left-[94.5px] desk:top-[3.4px] desk:m-0" width="7" height="9" viewBox="0 0 7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.3 1.2 5.6 4.5 1.3 7.8" /></svg></a>
+      </p>
+
+      <header class="px-4 pt-4 desk:contents">
+        <nav aria-label="Site" class="dp mx-auto flex h-[59px] max-w-[678px] items-center justify-between gap-3 rounded-full border-2 border-black pl-[16px] pr-[4px] sm:pl-[21px] desk:w-[678px]" style="--x: 344px; --y: 77px">
+          <a href="./" aria-label="SparePage home"><img src="assets/landing/logo-nav.svg" alt="" width="141" height="46" class="block h-auto w-[108px] sm:w-[141px]" /></a>
+          <div class="flex items-center text-base font-semibold">
+            <a href="terms.html" class="mr-4 hover:text-leaf sm:mr-[33px]">Terms</a>
+            <a href="privacy.html" class="mr-4 hover:text-leaf sm:mr-[30px]" data-m="privacy">Privacy</a>
+            <a href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan" class="btn h-[47px] w-[108px] sm:w-[119px]" data-m="gs">Get Started</a>
+          </div>
         </nav>
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
-      </div>
-    </header>
+      </header>
 
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="wrap">
-          <h1 id="hero-title">Print fewer pages from Google Docs.</h1>
-          <p class="lede">
-            SparePage cuts wordy text and fixes the formatting that wastes paper and ink, in one
-            click. Try it on your own writing below.
+      <main class="contents">
+        <section aria-labelledby="hero-title" class="contents">
+          <img src="assets/landing/hero-doodles.svg" alt="" width="992" height="420" class="dp pointer-events-none hidden desk:block" style="--x: 200px; --y: 165px" />
+          <h1 id="hero-title" class="dpc mt-12 px-4 text-center font-display text-[40px] leading-none desk:mt-0 desk:p-0 desk:text-[56px]" data-m="title" style="--y: 198px">Make every page count.</h1>
+          <p class="dpc mx-auto mt-4 max-w-[1000px] px-4 text-center text-lg font-medium leading-[29px] desk:mt-0 desk:p-0 desk:text-[21.4px]" data-m="sub" style="--y: 273px">
+            <span class="desk:relative desk:left-px desk:block">SparePage reduces print waste by identifying wasteful formatting in Google Docs and suggesting</span>
+            <span class="desk:relative desk:-left-[3px] desk:block">eco-friendly fixes that save paper and ink.</span>
           </p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
-            <a class="btn btn-quiet" href="docx-fix/">Fix a Word file</a>
+          <div class="mt-6 text-center desk:mt-0">
+            <a href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan" class="btn dp h-[47px] w-[195px]" data-m="ext" style="--x: 585px; --y: 346px">Get the extension</a>
           </div>
-          <div class="purpose">
-            <h2>What SparePage is</h2>
-            <p>
-              SparePage is a free Chrome extension for Google Docs. After you sign in with Google,
-              it reads the document you have open, through the Google Docs API, to find formatting
-              and wording that waste paper and ink when printed. It changes your document only when
-              you click Apply. It uses your Google data for that one purpose, sends none of it to us
-              or anyone else, and does not use it for advertising or to train any AI model.
-              <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms</a>
-            </p>
-          </div>
-          <p class="fine">Free and open source. No account with us, no AI, no tracking.</p>
+        </section>
 
-          <div class="try" id="try">
-            <div class="try-editor">
-              <div class="try-head"><span>Your text</span><span id="try-words">0 words</span></div>
-              <label class="sr-only" for="try-input">Text to shorten</label>
-              <textarea id="try-input" spellcheck="false" placeholder="Enter or paste your text here to check it..."></textarea>
-              <div class="try-actions">
-                <button type="button" class="btn btn-primary" id="try-example">Insert example text</button>
-                <a class="btn btn-quiet" href="docx-fix/">Check a Word document</a>
-              </div>
-            </div>
-            <div class="try-results" aria-live="polite">
-              <div class="try-head"><span>Shorter version</span></div>
-              <div id="try-output">
-                <noscript><p class="try-empty">Turn on JavaScript to try the text checker.</p></noscript>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        <section aria-label="Check a Word or PDF file" class="contents">
+          <img src="assets/landing/report.svg" alt="" width="465" height="425" class="dp hidden desk:block" style="--x: 95px; --y: 595px" />
+          <label id="drop" class="dp relative mx-4 mt-12 flex h-[300px] cursor-pointer flex-col items-center justify-center desk:m-0 desk:block desk:h-[366px] desk:w-[621px]" style="--x: 646px; --y: 612px">
+            <svg class="pointer-events-none absolute inset-0 h-full w-full overflow-visible" aria-hidden="true"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" rx="33" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 2" /></svg>
+            <input type="file" id="file" class="sr-only" accept=".docx,.pdf,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+            <span class="btn h-[47px] w-[148px] desk:absolute desk:left-[calc(50%-74px)] desk:top-[145px]" data-m="select">Select file</span>
+            <span class="mt-[14px] text-[15.5px] leading-none desk:absolute desk:inset-x-0 desk:top-[204px] desk:m-0 desk:text-center" data-m="ordrop">or drop here</span>
+          </label>
+          <p id="status" role="status" aria-live="polite" class="dpc px-4 text-center text-sm font-semibold empty:hidden" style="--y: 990px"></p>
+          <p class="dpc mt-6 px-4 text-center text-[15.8px] leading-normal text-[#514d49] desk:mt-0 desk:p-0 desk:leading-none" data-m="fine" style="--y: 1014px">
+            By uploading, you agree to SparePage&rsquo;s <a class="underline hover:text-leaf" href="terms.html">Terms of Use</a>. Read our <a class="underline hover:text-leaf" href="privacy.html">Privacy Policy</a>.
+          </p>
+        </section>
+      </main>
+    </div>
 
-      <section class="trust" aria-label="What to expect">
-        <ul>
-          <li><b>Free</b> to use</li>
-          <li><b>No account</b> with us</li>
-          <li><b>No AI</b>, no tracking</li>
-          <li><b>Open source</b> under MIT</li>
-          <li><b>No server</b> receives your files</li>
-        </ul>
-      </section>
-
-      <section class="section" aria-labelledby="tools-title">
-        <div class="wrap">
-          <div class="block-head">
-            <h2 id="tools-title">Fix print waste where you write</h2>
-            <p>
-              Pick the app you use. Each tool finds the same kinds of waste, and none of them sends
-              your document to us.
-            </p>
-          </div>
-          <div class="tools">
-            <article class="tool tool-main">
-              <h3>Google Docs</h3>
-              <p>
-                The Chrome extension checks your document as you write, shows the page count, and
-                fixes each issue in one click.
-              </p>
-              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
-            </article>
-            <article class="tool">
-              <h3>Word</h3>
-              <p>
-                Drop in a .docx file and download a corrected copy. It all happens in your
-                browser. A Word add-in is in testing.
-              </p>
-              <a class="btn btn-quiet" href="docx-fix/">Fix a Word file</a>
-            </article>
-            <article class="tool">
-              <h3>PDF</h3>
-              <p>
-                Check a PDF from any app for blank and ink-heavy pages before you print. This one
-                is experimental.
-              </p>
-              <a class="btn btn-quiet" href="pdf-check/">Check a PDF</a>
-            </article>
-          </div>
+    <section id="about" class="seq relative mx-2 mt-12 rounded-[32px] bg-forest desk:rounded-[60px] font-display text-cream desk:mt-0" aria-label="What SparePage fixes">
+      <section data-s="s1">
+        <div data-stage class="sticky top-0 h-screen overflow-hidden">
+          <h2 data-a="t1" class="seq-h whitespace-nowrap"><span data-b aria-hidden="true" style="opacity: 0">&bull;</span>Shrink oversized text</h2>
+          <h2 data-a="t2" class="seq-h"><span data-b aria-hidden="true" style="opacity: 0">&bull;</span>Clear out blank lines and empty pages</h2>
+          <h2 data-a="t3" class="seq-h"><span data-b aria-hidden="true" style="opacity: 0">&bull;</span><span data-a="hl">Swap ink-heavy highlights for an underline</span></h2>
+          <ul class="m-0 list-none p-0">
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Narrow wide margins</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Check the page count first</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Cut space between paragraphs</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Shrink oversized headings</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Print in black and white</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Print only the pages you need</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Tighten line spacing</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Remove background colors</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Turn colored text black</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Drop empty headers and footers</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Swap page breaks for dividers</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Use a lighter font weight</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Remove empty table rows</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Trim table cell padding</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Skip the cover page</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Merge short paragraphs</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Lighten heavy borders</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Remove watermarks</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Print on both sides</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Fit two pages per sheet</li>
+            <li data-li><span data-b aria-hidden="true">&bull;</span>Preview before printing</li>
+          </ul>
+          <div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div>
+          <div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div><div data-hl aria-hidden="true"></div>
+          <div data-vl aria-hidden="true"></div><div data-vl aria-hidden="true"></div><div data-vl aria-hidden="true"></div>
+          <div data-a="band" aria-hidden="true" class="absolute inset-x-0 top-0 z-[2] bg-forest opacity-0"></div>
+          <h2 data-a="lh" class="seq-h z-[3]">Turn long lists into a compact table</h2>
         </div>
       </section>
 
-      <section class="section band" aria-labelledby="spot-title">
-        <div class="wrap spot">
-          <div>
-            <h2 id="spot-title">A spell checker for print waste</h2>
-            <p>
-              A small button sits in the corner of your document with the number of issues found.
-              Open it, and every issue comes with the fix and what it saves.
-            </p>
-            <ol class="mini-steps">
-              <li><b>Review the list.</b> <b>Find</b> jumps to the spot in your document.</li>
-              <li><b>Apply what you agree with</b>, one at a time or all at once. Your document changes only when you click Apply.</li>
-              <li><b>Press Ctrl+P.</b> SparePage shows the page count and what is left to fix before the print dialog opens.</li>
-            </ol>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
-              <a class="btn btn-quiet" href="guide.html">Do it by hand instead</a>
-            </div>
-          </div>
-          <div class="panel" role="group" aria-label="Example of the SparePage panel on a sample document">
-            <div class="panel-head">
-              <img src="assets/logo.svg" alt="" />
-              <div><b>SparePage</b><span>Sample document &middot; <span data-issue-count>8 issues found</span></span></div>
-            </div>
-            <div class="panel-body" data-flag-types="highlight,fontSize,verbose"></div>
-          </div>
+      <div data-s="sp1" aria-hidden="true"></div>
+
+      <section data-s="para">
+        <div data-stage class="sticky top-0 h-screen overflow-hidden">
+          <h2 data-a="ph1" class="seq-h">Cut wordy paragraphs down</h2>
+          <p data-a="pp" class="absolute left-0 top-0 m-0 flex flex-wrap text-[calc(36px*var(--k))] leading-[1.35]">
+            <span data-w="k">To</span> <span data-w="d">really,</span> <span data-w="d">truly</span> <span data-w="d">make</span> <span data-w="d">sure</span> <span data-w="d">that</span> <span data-w="d">you</span> <span data-w="d">can</span> <span data-w="k">print</span> <span data-w="d">this</span> <span data-w="d">entire</span> <span data-w="d">document</span> <span data-w="k">on</span> <span data-w="d">noticeably</span> <span data-w="k">fewer</span> <span data-w="k">pages,</span> <span data-w="d">it</span> <span data-w="d">is</span> <span data-w="d">honestly</span> <span data-w="d">quite</span> <span data-w="d">important</span> <span data-w="d">that</span> <span data-w="d">you</span> <span data-w="d">go</span> <span data-w="d">back</span> <span data-w="d">through</span> <span data-w="d">and</span> <span data-w="k">cut</span> <span data-w="d">out</span> <span data-w="d">each</span> <span data-w="d">and</span> <span data-w="d">every</span> <span data-w="d">one</span> <span data-w="d">of</span> <span data-w="d">the</span> <span data-w="d">extra</span> <span data-w="k">words</span> <span data-w="d">that</span> <span data-w="k">you</span> <span data-w="k">don&rsquo;t</span> <span data-w="d">actually</span> <span data-w="k">need.</span>
+          </p>
         </div>
       </section>
 
-      <section class="section feature" aria-labelledby="f1">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f1">Swap ink-heavy highlights for an underline</h2>
-            <p>A background highlight floods the page with ink when it prints. SparePage finds each one and offers an underline instead, which keeps the emphasis and uses a fraction of the ink.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="highlight"></div>
-        </div>
-      </section>
-      <section class="section feature band reverse" aria-labelledby="f2">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f2">Bring oversized text back to size</h2>
-            <p>Body text set at 16 or 18 points pushes the rest of the document onto extra pages. SparePage shows which paragraphs are bigger than the rest and resets them in one click.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="fontSize"></div>
-        </div>
-      </section>
-      <section class="section feature" aria-labelledby="f3">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f3">Clear out blank lines and empty pages</h2>
-            <p>Stacks of empty lines and trailing blank pages add sheets without adding words. SparePage collapses them, and swaps a half-empty page break for a thin divider.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="doubleSpacing"></div>
-        </div>
-      </section>
-      <section class="section feature band reverse" aria-labelledby="f4">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f4">Turn long lists into a compact table</h2>
-            <p>A run of short bullets can fill a page on its own. SparePage rebuilds it as a table that says the same thing in a fraction of the space.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="bulletSprawl"></div>
-        </div>
-      </section>
-      <section class="section feature" aria-labelledby="f5">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f5">Cut wordy paragraphs down</h2>
-            <p>It finds padded phrases like &ldquo;in order to&rdquo;, filler words, repeated sentences and very long paragraphs, then writes a shorter version you can edit before you apply it. Every change is listed, and nothing is sent to an AI service.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="verbose"></div>
-        </div>
-      </section>
-      <section class="section feature band reverse" aria-labelledby="f6">
-        <div class="wrap feature-grid">
-          <div class="feature-text">
-            <h2 id="f6">Shrink pictures that fill the page</h2>
-            <p>A picture that covers most of a page is heavy on ink and often pushes text onto the next sheet. SparePage scales it down to a sensible size and keeps it in place.</p>
-          </div>
-          <div class="feature-visual" data-flag-types="largeImage"></div>
-        </div>
-      </section>
+      <div data-s="sp2" aria-hidden="true"></div>
 
-      <section class="section" id="calculator" aria-labelledby="calc-title">
-        <div class="wrap split">
-          <div>
-            <h2 id="calc-title">How much paper could you save?</h2>
-            <p>
-              Fill in your own numbers. This is plain arithmetic, not a promise: SparePage shows
-              the real saving for each document in its panel.
-            </p>
-            <p class="note">
-              One page saved per document is a modest starting point. A document with wide
-              margins and large text often saves more.
-            </p>
+      <section data-s="pic">
+        <div data-stage class="sticky top-0 h-screen overflow-hidden">
+          <div data-a="pic" class="absolute left-0 top-0 z-[1] h-full w-full overflow-hidden rounded-3xl">
+            <img data-a="img" src="assets/landing/picnic.jpg" alt="A picnic on the grass beside a forest lake" class="block h-full w-full object-cover" />
+            <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,.34),rgba(0,0,0,.1)_72%)]"></div>
           </div>
-          <form class="calc" id="calc" aria-labelledby="calc-title" onsubmit="return false">
-            <label>
-              <span>Documents you print each week</span>
-              <input type="number" id="docs" value="5" min="0" max="500" inputmode="numeric" />
-            </label>
-            <label>
-              <span>Weeks you print each year</span>
-              <input type="number" id="weeks" value="36" min="0" max="52" inputmode="numeric" />
-            </label>
-            <label>
-              <span>Pages saved per document</span>
-              <input type="number" id="saved" value="1" min="0" max="50" inputmode="numeric" />
-            </label>
-            <label class="check">
-              <input type="checkbox" id="duplex" />
-              <span>I print on both sides of the sheet</span>
-            </label>
-            <div class="calc-out" aria-live="polite">
-              <div><b id="out-sheets">180</b><span>sheets saved each year</span></div>
-              <div><b id="out-reams">0.4</b><span>reams of 500 sheets</span></div>
-              <div><b id="out-stack">1.8 cm</b><span>of paper, stacked</span></div>
-            </div>
-          </form>
-        </div>
-      </section>
-
-      <section class="section band" aria-labelledby="private-title">
-        <div class="wrap split">
-          <div>
-            <h2 id="private-title">Your document stays with you</h2>
-            <p>
-              SparePage has no server. It reads the document you have open through Google&rsquo;s
-              Docs API, checks it inside your browser, and writes back only the fixes you accept.
-            </p>
-            <p>
-              Wordy paragraphs are shortened by a library of plain-language rules, the way spell
-              checkers worked before AI. Nothing is sent to an AI service.
-            </p>
-            <p><a href="privacy.html">Read the privacy policy</a></p>
-          </div>
-          <dl class="facts">
-            <div><dt>Google access</dt><dd>Docs only, one permission</dd></div>
-            <div><dt>Servers we run</dt><dd>None</dd></div>
-            <div><dt>Data we collect</dt><dd>None</dd></div>
-            <div><dt>AI services used</dt><dd>None</dd></div>
-            <div><dt>Price</dt><dd>Free</dd></div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="section" id="faq" aria-labelledby="faq-title">
-        <div class="wrap">
-          <div class="block-head"><h2 id="faq-title">Frequently asked questions</h2></div>
-          <div class="faq">
-            <details>
-              <summary>Who can use it?</summary>
-              <p>
-                Anyone with Google Chrome on a computer and a Google account. Other browsers, such as Arc, Brave or Edge, cannot sign in. SparePage is free in the
-                <a href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Chrome Web Store</a>, and Google has verified its sign-in.
-                School and work accounts may need an administrator to allow it.
-              </p>
-            </details>
-            <details>
-              <summary>Does it change my document without asking?</summary>
-              <p>
-                No. It only reads your document until you click Apply or Apply all. Each change
-                appears in Google&rsquo;s version history (File, then Version history), so you can
-                restore an earlier copy.
-              </p>
-            </details>
-            <details>
-              <summary>Will it delete my sentences?</summary>
-              <p>
-                Not on its own. Padded phrases and filler words are swapped or removed, and every
-                change is listed. For a very long paragraph it can also suggest leaving out the
-                least important sentences. That suggestion is marked for review, you can edit it
-                first, and it is never part of Apply all.
-              </p>
-            </details>
-            <details>
-              <summary>Does it use AI?</summary>
-              <p>
-                No. Wordy paragraphs are shortened with a fixed library of plain-language
-                replacements and simple sentence rules, and the panel lists every change so you can
-                check it. Nothing is sent to an AI service.
-              </p>
-            </details>
-            <details>
-              <summary>Is the page count exact?</summary>
-              <p>
-                It uses Google&rsquo;s own PDF export, so it matches what prints. If that is not
-                available for a document, SparePage shows an estimate and labels it
-                &ldquo;estimate&rdquo;.
-              </p>
-            </details>
-            <details>
-              <summary>Does it work with Word, Pages or other browsers?</summary>
-              <p>
-                The extension is for Google Docs in Chrome. For a Word .docx file, use the
-                <a href="docx-fix/">Word file tool</a>. For anything else, save a PDF and use the
-                <a href="pdf-check/">PDF check</a>. Both work in any modern browser.
-              </p>
-            </details>
-            <details>
-              <summary>How do I remove its access?</summary>
-              <p>
-                Open your
-                <a href="https://myaccount.google.com/permissions">Google account permissions</a>,
-                choose SparePage, and remove access. Removing the extension from Chrome stops it
-                running at all.
-              </p>
-            </details>
+          <div class="pointer-events-none absolute inset-0 z-[2] flex items-center justify-center">
+            <h2 data-a="ph2" class="m-0 text-center text-[calc(42px*var(--k))] font-normal leading-[1.3] [text-shadow:0_1px_18px_rgba(0,0,0,.25)]">Shrink pictures that fill the page</h2>
           </div>
         </div>
       </section>
+    </section>
 
-      <section class="section band" aria-labelledby="cta-title">
-        <div class="wrap">
-          <div class="cta">
-            <h2 id="cta-title">Try it on your next print.</h2>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/sparepage-eco-formatting/ckpmdoeegcphjabkldemolclppipjkan">Add to Chrome</a>
-              <a class="btn btn-quiet" href="https://github.com/ibcsprojects/SparePage">See the source</a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+    <section id="faq" class="faq mx-auto px-4 pb-10 pt-16 desk:w-[806px] desk:p-0 desk:pb-[63px] desk:pt-[var(--faq-top)]" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="text-center font-display text-[36px] leading-none desk:-mx-[200px] desk:text-[56px]" data-m="faqh">Frequently asked questions</h2>
+      <div class="mt-8 text-[18px] text-[#514d49] desk:mt-[var(--faq-list)] desk:text-[21.6px]">
+        <details>
+          <summary data-m="q1">What does SparePage actually do?</summary>
+          <p>
+            It finds the formatting in a Google Doc that wastes paper and ink when printed, such as oversized text,
+            highlights, blank lines and empty pages, long lists, wordy paragraphs and pictures that fill the page, and
+            suggests a fix for each one. A Word file or PDF dropped above is checked the same way.
+          </p>
+        </details>
+        <details>
+          <summary>Does it change my document automatically?</summary>
+          <p>
+            No. It only reads your document until you click Apply or Apply all, and every change shows in Google&rsquo;s
+            version history. A Word file is never changed: fixes go into a copy you download.
+          </p>
+        </details>
+        <details>
+          <summary>Is my document private?</summary>
+          <p>
+            Yes. SparePage has no server. It reads the open document through the Google Docs API, checks it in your
+            browser and writes back only the fixes you accept. Your data is not sent to us or anyone else, and is not used
+            for advertising or to train AI. Files dropped on this page stay on your computer.
+          </p>
+        </details>
+        <details>
+          <summary>Is SparePage free?</summary>
+          <p>Yes. It is free in the Chrome Web Store and open source under the MIT licence.</p>
+        </details>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <div class="wrap">
-        <div class="foot-grid">
-          <div class="foot-brand">
-            <a class="brand" href="./"><img src="assets/logo.svg" alt="" /><span class="brand-text"><b>SparePage</b></span></a>
-            <p>Find and fix the formatting that wastes paper and ink. Free and open source.</p>
-          </div>
-          <nav class="foot-col" aria-label="Tools">
-            <h2>Tools</h2>
-            <a href="install.html">Google Docs extension</a>
-            <a href="docx-fix/">Word file tool</a>
-            <a href="pdf-check/">PDF check</a>
-          </nav>
-          <nav class="foot-col" aria-label="Learn">
-            <h2>Learn</h2>
-            <a href="guide.html">Do it by hand</a>
-            <a href="install.html">Install</a>
-            <a href="./#calculator">Paper calculator</a>
-            <a href="./#faq">Questions</a>
-          </nav>
-          <nav class="foot-col" aria-label="Project">
-            <h2>Project</h2>
-            <a href="https://github.com/ibcsprojects/SparePage">Source on GitHub</a>
-            <a href="https://github.com/ibcsprojects/SparePage/issues">Report an issue</a>
-            <a href="https://github.com/ibcsprojects/SparePage/security/policy">Security policy</a>
-            <a href="mailto:support@sparepage.app">Email support</a>
-          </nav>
-          <nav class="foot-col" aria-label="Legal">
-            <h2>Legal</h2>
-            <a href="privacy.html">Privacy policy</a>
-            <a href="terms.html">Terms of use</a>
-          </nav>
-        </div>
-        <div class="foot-base">
-          <span>SparePage, MIT licence</span>
-          <span>Created by Manav Purswani and Cata Gamero</span>
-          <p class="legal">SparePage is an independent open-source project. It is not affiliated with, endorsed by or sponsored by Google or Microsoft. Google, Google Docs and Chrome are trademarks of Google LLC. Microsoft and Word are trademarks of the Microsoft group of companies.</p>
-        </div>
+    <footer>
+      <img src="assets/landing/wordmark.svg" alt="SparePage" width="1333" height="285" class="wordmark ml-[0.732%] block h-auto w-[97.584%]" />
+      <div class="relative flex flex-wrap gap-x-[37px] gap-y-2 px-[38px] pb-[46px] pt-[46px] text-[21.4px] leading-none text-[#514d49]">
+        <span data-m="f1">&copy; SparePage 2026</span>
+        <a class="hover:text-leaf" href="terms.html" data-m="f2">Terms</a>
+        <a class="hover:text-leaf" href="privacy.html" data-m="f3">Privacy</a>
       </div>
     </footer>
 
-    <script src="calculator.js"></script>
     <script src="home.js"></script>
   </body>
 </html>

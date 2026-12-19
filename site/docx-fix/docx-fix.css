@@ -24,15 +24,3 @@
   font-weight: 600;
   color: var(--accent-strong);
 }
-.fx-help {
-  margin-top: 48px;
-  max-width: 70ch;
-}
-.fx-help h2 {
-  font-size: 21px;
-  margin: 0 0 8px;
-}
-.fx-help li {
-  color: var(--ink-soft);
-  margin-bottom: 8px;
-}

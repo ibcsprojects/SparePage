@@ -1,17 +1,4 @@
-.pc-intro {
-  padding: 48px 0 8px;
-  max-width: 58ch;
-}
-.pc-intro h1 {
-  font-size: 38px;
-  line-height: 1.1;
-  letter-spacing: -0.015em;
-  margin: 0 0 12px;
-}
-.pc-intro p {
-  color: var(--ink-soft);
-  margin: 0;
-}
+
 .pc-tag {
   display: inline-block;
   margin-left: 4px;
@@ -21,39 +8,6 @@
   color: var(--accent-strong);
   font-size: 13px;
   font-weight: 600;
-}
-
-.pc-drop {
-  position: relative;
-  display: grid;
-  place-items: center;
-  gap: 4px;
-  margin-top: 28px;
-  padding: 44px 24px;
-  border: 1.5px dashed #c5d3bf;
-  border-radius: var(--r-lg);
-  background: var(--surface);
-  text-align: center;
-  cursor: pointer;
-}
-.pc-drop:hover,
-.pc-drop.is-over {
-  border-color: var(--accent);
-  background: var(--accent-wash);
-}
-.pc-drop input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
-.pc-drop-main {
-  font-weight: 600;
-  font-size: 17px;
-}
-.pc-drop-sub {
-  font-size: 14px;
-  color: var(--ink-faint);
 }
 
 .pc-status {

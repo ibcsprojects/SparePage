@@ -17,7 +17,7 @@ Nothing is blocking. The website now says sign-in works only in Google Chrome.
 A launchWebAuthFlow fallback for other browsers is undecided and can wait.
 
 Standing rules for this work: no Claude attribution in commits or pull
-requests. Cata is "he".
+requests.
 
 Push policy: the wrap-up never pushes, so nothing here has been published.
 Don't push anything unless I ask in that session.

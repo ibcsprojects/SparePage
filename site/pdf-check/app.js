@@ -39,6 +39,23 @@ drop.addEventListener('drop', (e) => {
   if (file) void check(file)
 })
 
+// A PDF dropped on the homepage waits in IndexedDB (src/web/handoff.ts). Take it and delete it.
+if (new URLSearchParams(location.search).get('from') === 'home') {
+  history.replaceState(null, '', location.pathname + location.hash)
+  const open = indexedDB.open('sparepage-handoff', 1)
+  open.onupgradeneeded = () => open.result.createObjectStore('files')
+  open.onsuccess = () => {
+    const db = open.result
+    const tx = db.transaction('files', 'readwrite')
+    const req = tx.objectStore('files').get('file')
+    tx.objectStore('files').delete('file')
+    tx.oncomplete = () => {
+      db.close()
+      if (req.result) void check(req.result)
+    }
+  }
+}
+
 function say(text, isError = false) {
   status.textContent = text
   status.classList.toggle('is-error', isError)

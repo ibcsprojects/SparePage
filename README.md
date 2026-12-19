@@ -31,7 +31,6 @@ unfixed before the print dialog opens.
 - **Word file tool** (`site/docx-fix/`): choose a .docx, review the issues, download a fixed copy. It uses the same checks as the extension on Word's document XML (`src/lib/ooxml/`) and runs entirely in the browser. Build it with `npm run site:build`.
 - **Word add-in** (`site/addin/`, notes in `docs/ADDIN.md`): a task pane inside Word with the same checks. Try it with `npm run addin:dev`.
 - **PDF check** (`site/pdf-check/`): finds blank and ink-heavy pages in any PDF.
-- **Text checker** (home page, `src/web/home.ts`): paste text and see the shorter version and every change, using the same rewriter as the extension.
 
 ## Install
 
